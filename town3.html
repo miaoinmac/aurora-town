@@ -1622,6 +1622,17 @@ E10("Komodo dragons are the world's largest living ___.",["lizards", "birds", "f
 E10("It's late. You ___ go to bed.",["had better", "had better to", "have better", "better had"],"had better＋原形動詞＝最好……");
 E10("I'd better ___ away from them!",["stay", "stays", "staying", "to stay"],"had better（I'd better）後面接原形動詞。");
 E10R(["I'd better", "stay away", "from", "them!"]);
+E10T("Type the missing word.\nWash your hands. ___ can make you sick.","bacteria","bacteria 細菌");
+E10T("Type the missing word.\nI cut my finger, and ___ came out.","blood","blood 血液");
+E10T("Type the missing word.\nThe ___ bird laid three eggs.","female","female 雌性（male 雄性）");
+E10T("Type the missing word.\n___ makes summers hotter.","climate change","climate change 氣候變遷");
+E10("What makes a Komodo dragon's bite dangerous?",["bacteria and venom", "fire and ice", "sugar and salt", "water and air"],"咬傷危險不只因為細菌，還有毒液（venom）。");
+E10("The venom stops blood from ___.",["clotting", "moving", "growing", "smelling"],"毒液讓血液沒辦法凝結（clot），所以會一直流血。");
+E10("Sometimes a female can have babies without a male. The babies are always ___.",["male", "female", "eggs", "big"],"這樣出生的寶寶一定是雄性（male）。");
+E10("Where do most Komodo dragons live?",["on five islands in Indonesia", "in the UK", "in Taiwan", "in the sea"],"牠們主要住在印尼的五座島上，現在不到 4,000 隻。");
+E10("My cat is as ___ as your dog.",["big", "bigger", "biggest", "more big"],"as＋形容詞原級＋as＝和……一樣，中間不加 er。");
+E10("Amy is ___ her brother. They are the same height.",["as tall as", "as taller as", "tall as", "as tall than"],"一樣高＝as tall as。");
+E10R(["Their venom", "is as strong as", "that of", "some snakes."]);
 
 // 英文文法：形容詞 vs 副詞（補習班 F0 Lesson 4，11/23 這週）。句子自己寫；詳解用中文
 let E9n = 0; const E9id = () => `英9-${++E9n}`;
@@ -3874,7 +3885,7 @@ function startGame(list){
 
 // 週六單字總複習（2026-11-15 使用者：週五舞蹈課沒時間，改週六）：週六先把這週一～五雜誌單字全部重拼一遍，拼對才算過
 // 每做一天雜誌就在 MAG_DAYS 加一行（日期：當天拼字題的答案）
-const MAG_DAYS = {"2026-11-09":["new","hard","continue","interesting"], "2026-11-10":["regret","desire","advertisement","treat"], "2026-11-11":["scarf","deal","beat","nearly"], "2026-11-12":["human","loss","protect","energy"], "2026-11-16":["hang","dry","turn","up"], "2026-11-17":["directions","wash","pull","symbol"], "2026-11-18":["ocean","whale","rest","break"], "2026-11-23":["village","respect","grade","daughter"], "2026-11-24":["swing","imagine","secret","paints"], "2026-11-25":["alone","fault","accept","bridge"], "2026-11-26":["form","term","introduce","culture"], "2026-11-27":["disappear","local","exhibition","key"], "2026-12-01":["blanket","perfect","plate","safety"], "2026-12-02":["place","seat","boil","dig"], "2026-12-03":["coast","spirit","factory","museum"], "2026-12-04":["swim","set","nature","downtown"], "2026-12-07":["novel","dish","beyond","judge"], "2026-12-08":["dragon","breathe","edge","tongue"]};
+const MAG_DAYS = {"2026-11-09":["new","hard","continue","interesting"], "2026-11-10":["regret","desire","advertisement","treat"], "2026-11-11":["scarf","deal","beat","nearly"], "2026-11-12":["human","loss","protect","energy"], "2026-11-16":["hang","dry","turn","up"], "2026-11-17":["directions","wash","pull","symbol"], "2026-11-18":["ocean","whale","rest","break"], "2026-11-23":["village","respect","grade","daughter"], "2026-11-24":["swing","imagine","secret","paints"], "2026-11-25":["alone","fault","accept","bridge"], "2026-11-26":["form","term","introduce","culture"], "2026-11-27":["disappear","local","exhibition","key"], "2026-12-01":["blanket","perfect","plate","safety"], "2026-12-02":["place","seat","boil","dig"], "2026-12-03":["coast","spirit","factory","museum"], "2026-12-04":["swim","set","nature","downtown"], "2026-12-07":["novel","dish","beyond","judge"], "2026-12-08":["dragon","breathe","edge","tongue"], "2026-12-09":["bacteria","blood","female","climate change"]};
 function satList(){
   const d = new Date(); if(d.getDay()!==6) return [];
   const t = today(), from = new Date(d.getFullYear(),d.getMonth(),d.getDate()-6).toLocaleDateString("sv");
@@ -4182,7 +4193,7 @@ document.getElementById("wmap").style.backgroundImage = `url("${IMG("bg_world2")
 document.getElementById("sWeak").onclick = ()=>{ cfg.weak = !cfg.weak; syncSettings(); };
 document.getElementById("tHelp").onclick = ()=>startTut();
 // 雜誌影片暗號（2026-11-10 起）：影片四關各給一個暗號字，四個都打對就領獎勵，每一集只能領一次
-const MAG_CODES = {"11/10 Buy-Buy Monster":["STOP","NEED","WAIT","SMART"], "11/11 綠圍巾":["PRICE","LAST","THINK","ENOUGH"], "11/12 植物睡覺 Munch Bug":["DARK","SLEEP","SAFE","LIGHT"], "11/16 洗衣店 Soggy Sock":["RAIN","DRYER","WAIT","HEAT"], "11/17 縮水襯衫 Shrinko":["SMALL","LABEL","CIRCLE","CARE"], "11/18 鯨落 Gloomo":["DEEP","BONES","FOOD","LIFE"], "11/23 泰瑞比西亞 Snubbo":["DRAW","FAST","RESPECT","FRIEND"], "11/24 秘密王國 Snippo":["ROPE","SECRET","KING","ART"], "11/25 勇敢的橋 Fretto":["RIVER","BRAVE","BRIDGE","QUEEN"], "11/26 聲音地景 Hushko":["EARS","SOUND","PLACE","MUSIC"], "11/27 把聲音留下來 Fadey":["KEEP","LOCAL","TAINAN","STORY"], "12/1 火鍋 Frosto":["COLD","HOME","CLAMS","SAFE"], "12/2 火鍋 Grabbo":["TARO","BEEF","BOIL","SHARE"], "12/3 邁阿密 Greyzo":["BEACH","CUBA","PAINT","COLOR"], "12/4 邁阿密 Snappo":["SWIM","DECO","GATOR","PARK"], "12/7 臺灣漫遊錄 Blotto":["BOOK","TRAIN","PRIZE","READ"], "12/8 科摩多龍 Flamo":["IRON","DEER","TONGUE","SMELL"]};
+const MAG_CODES = {"11/10 Buy-Buy Monster":["STOP","NEED","WAIT","SMART"], "11/11 綠圍巾":["PRICE","LAST","THINK","ENOUGH"], "11/12 植物睡覺 Munch Bug":["DARK","SLEEP","SAFE","LIGHT"], "11/16 洗衣店 Soggy Sock":["RAIN","DRYER","WAIT","HEAT"], "11/17 縮水襯衫 Shrinko":["SMALL","LABEL","CIRCLE","CARE"], "11/18 鯨落 Gloomo":["DEEP","BONES","FOOD","LIFE"], "11/23 泰瑞比西亞 Snubbo":["DRAW","FAST","RESPECT","FRIEND"], "11/24 秘密王國 Snippo":["ROPE","SECRET","KING","ART"], "11/25 勇敢的橋 Fretto":["RIVER","BRAVE","BRIDGE","QUEEN"], "11/26 聲音地景 Hushko":["EARS","SOUND","PLACE","MUSIC"], "11/27 把聲音留下來 Fadey":["KEEP","LOCAL","TAINAN","STORY"], "12/1 火鍋 Frosto":["COLD","HOME","CLAMS","SAFE"], "12/2 火鍋 Grabbo":["TARO","BEEF","BOIL","SHARE"], "12/3 邁阿密 Greyzo":["BEACH","CUBA","PAINT","COLOR"], "12/4 邁阿密 Snappo":["SWIM","DECO","GATOR","PARK"], "12/7 臺灣漫遊錄 Blotto":["BOOK","TRAIN","PRIZE","READ"], "12/8 科摩多龍 Flamo":["IRON","DEER","TONGUE","SMELL"], "12/9 科摩多龍 Draggy":["BITE","BLOOD","BABY","ISLAND"]};
 document.getElementById("tCode").onclick = ()=>{ sfx("tap");
   const v = prompt("📬 輸入雜誌影片裡的 4 個暗號（中間空一格）"); if(!v) return;
   const got = new Set(v.toUpperCase().match(/[A-Z]+/g)||[]);
